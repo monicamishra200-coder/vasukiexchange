@@ -1,0 +1,1455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#050506">
+  <meta name="description" content="Vasuki Exchange — Cricket Games, Aviator, Color Trading, Dragon Tiger, Live Casino &amp; Slots. Instant ID activation, 10% joining bonus, and 24/7 support at vasukiexchange.com.">
+
+  <!-- Open Graph / Social Sharing (WhatsApp, Telegram, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.vasukiexchange.com">
+  <meta property="og:title" content="Vasuki Exchange — Play With Power, Win With Vasuki">
+  <meta property="og:description" content="Cricket Games, Aviator, Color Trading, Dragon Tiger, Live Casino &amp; Slots. Claim your 10% joining bonus today.">
+  <meta property="og:image" content="images/logo-wide.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vasuki Exchange — Play With Power, Win With Vasuki">
+  <meta name="twitter:description" content="Instant ID activation, 10% joining bonus, fast withdrawals &amp; 24/7 support.">
+  <meta name="twitter:image" content="images/logo-wide.jpg">
+
+  <title>Vasuki Exchange — Play With Power, Win With Vasuki</title>
+  <link rel="icon" href="images/logo-small.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <style>
+    /* ═══════════════════════════════════════════════════
+       OBSIDIAN & TRIDENT GOLD + BETWINS STRUCTURE
+       - Headings/stats/badges: Chakra Petch
+       - Body copy: Inter (sentence case for readability)
+       - Palette matched directly to Vasuki black & gold logo
+       ═══════════════════════════════════════════════════ */
+    :root {
+      --bg: #050506;
+      --surface: #0d0d11;
+      --surface-2: #15151a;
+      --surface-3: #1c1c23;
+      --gold: #f0b429;
+      --gold-bright: #ffd566;
+      --gold-deep: #9c6a0d;
+      --gold-soft: rgba(240, 180, 41, 0.12);
+      --line: rgba(240, 180, 41, 0.25);
+      --line-subtle: rgba(255, 255, 255, 0.08);
+      --text: #f7f4ec;
+      --muted: #aca79c;
+      --wa: #25d366;
+      --wa-hover: #4ee384;
+      --tg: #27a7e7;
+      --tg-hover: #5cc0f0;
+      --font-display: 'Chakra Petch', 'Inter', system-ui, sans-serif;
+      --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+      --max: 1200px;
+      --radius: 14px;
+      --radius-sm: 10px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      -webkit-text-size-adjust: 100%;
+    }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -webkit-tap-highlight-color: rgba(240, 180, 41, 0.18);
+    }
+    a { color: inherit; text-decoration: none; touch-action: manipulation; }
+    button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; touch-action: manipulation; }
+    img { display: block; max-width: 100%; height: auto; }
+    :focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 3px; }
+
+    h1, h2, h3, .font-display { font-family: var(--font-display); }
+    .wrap { width: min(var(--max), calc(100% - 44px)); margin: 0 auto; }
+    .topline {
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold-deep), var(--gold-bright), var(--gold), var(--gold-deep));
+    }
+
+    /* ── SPLIT EYEBROW BADGE (ADAPTED FROM BETWINS) ── */
+    .eyebrow-split {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: var(--font-display);
+      font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+      color: var(--gold-bright);
+      margin-bottom: 14px;
+    }
+    .eyebrow-pill {
+      display: inline-flex; align-items: center;
+      padding: 4px 12px; border-radius: 999px;
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #161004;
+      font-weight: 700; letter-spacing: .1em; font-size: 10px;
+    }
+
+    /* ── PILL BUTTONS (MIN 44PX TAP TARGET) ── */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 46px; padding: 12px 26px;
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #161004;
+      border: 1px solid var(--gold);
+      border-radius: 999px;
+      font-family: var(--font-display);
+      font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+      transition: transform .2s ease, filter .2s ease, box-shadow .2s ease;
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+      box-shadow: 0 10px 26px rgba(240, 180, 41, 0.28);
+    }
+    .btn:active { transform: translateY(0); }
+    .btn-outline {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 46px; padding: 12px 26px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 999px;
+      color: var(--text);
+      font-family: var(--font-display);
+      font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+      transition: border-color .2s, color .2s, transform .2s, background .2s;
+    }
+    .btn-outline:hover {
+      border-color: var(--gold); color: var(--gold-bright);
+      background: rgba(240, 180, 41, 0.06); transform: translateY(-2px);
+    }
+    .btn-wa { background: var(--wa); border-color: var(--wa); color: #05200e; }
+    .btn-wa:hover { background: var(--wa-hover); border-color: var(--wa-hover); box-shadow: 0 10px 24px rgba(37, 211, 102, 0.24); }
+    .btn-tg { background: var(--tg); border-color: var(--tg); color: #041f2d; }
+    .btn-tg:hover { background: var(--tg-hover); border-color: var(--tg-hover); box-shadow: 0 10px 24px rgba(39, 167, 231, 0.24); }
+    .btn-row { display: flex; gap: 12px; flex-wrap: wrap; }
+
+    /* ── HEADER / NAV ── */
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(5, 5, 6, 0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .nav { height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+    .brand-logo-img { height: 42px; width: auto; background: #000; mix-blend-mode: lighten; }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.02; }
+    .brand-text strong {
+      font-family: var(--font-display);
+      font-size: 16px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+      color: var(--gold-bright);
+    }
+    .brand-text small { font-size: 9px; letter-spacing: .24em; text-transform: uppercase; color: var(--muted); margin-top: 3px; }
+    .nav-links { display: flex; align-items: center; gap: 24px; color: #d5d0c6; font-size: 13px; font-weight: 500; }
+    .nav-links a { padding: 8px 2px; transition: color .2s; }
+    .nav-links a:hover { color: var(--gold-bright); }
+    .menu-btn {
+      display: none; min-width: 44px; min-height: 44px;
+      align-items: center; justify-content: center;
+      border: 1px solid var(--line); border-radius: 10px;
+      background: var(--surface); font-size: 18px;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      position: relative; overflow: hidden;
+      background:
+        radial-gradient(ellipse 60% 55% at 72% 48%, rgba(240, 180, 41, 0.16), transparent 70%),
+        radial-gradient(ellipse 40% 45% at 15% 20%, rgba(160, 24, 38, 0.11), transparent 70%),
+        #000000;
+      padding: 64px 0 98px;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 48px; align-items: center;
+    }
+    h1 {
+      font-size: clamp(36px, 5vw, 64px); line-height: 1.02;
+      font-weight: 700; letter-spacing: -0.02em; text-transform: uppercase;
+      margin: 6px 0 18px;
+    }
+    h1 em {
+      font-style: normal;
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero-copy { max-width: 500px; color: #cbc6ba; font-size: 15px; margin-bottom: 26px; }
+    .hero-wa {
+      display: inline-flex; align-items: center; gap: 8px; min-height: 44px;
+      margin-top: 10px; color: var(--wa-hover); font-size: 14px; font-weight: 700;
+    }
+    .hero-wa:hover { text-decoration: underline; }
+
+    .hero-logo-stage {
+      position: relative;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 24px 16px;
+    }
+    .hero-logo-stage::before {
+      content: ""; position: absolute; width: min(88%, 420px); aspect-ratio: 1/1;
+      border-radius: 50%; border: 1px dashed rgba(240, 180, 41, 0.24);
+      box-shadow: 0 0 90px rgba(240, 180, 41, 0.08);
+      pointer-events: none;
+    }
+    .hero-logo-stage img {
+      position: relative; z-index: 1;
+      width: 100%; max-width: 520px; height: auto;
+      mix-blend-mode: lighten;
+      filter: drop-shadow(0 18px 40px rgba(0, 0, 0, 0.92));
+    }
+    .hero-domain-pill {
+      position: relative; z-index: 1; margin-top: 16px;
+      display: inline-flex; align-items: center; gap: 8px; min-height: 40px;
+      padding: 8px 18px; border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(240, 180, 41, 0.08);
+      color: var(--gold-bright);
+      font-family: var(--font-display);
+      font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+      transition: background .2s, border-color .2s;
+    }
+    .hero-domain-pill:hover { background: var(--gold-soft); border-color: var(--gold-bright); }
+
+    /* ── OVERLAPPING 4-CARD STATS STRIP (ADAPTED FROM BETWINS) ── */
+    .stats-strip { position: relative; z-index: 5; margin-top: -50px; padding-bottom: 18px; }
+    .stats-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+    }
+    .stat-card {
+      display: flex; align-items: center; gap: 16px;
+      background: linear-gradient(180deg, var(--surface-2), var(--surface));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px 20px;
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.55);
+      transition: transform .25s ease, border-color .25s ease;
+    }
+    .stat-card:hover { transform: translateY(-4px); border-color: var(--gold-bright); }
+    .stat-icon {
+      width: 48px; height: 48px; min-width: 48px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #161004;
+      display: grid; place-items: center; font-size: 20px;
+    }
+    .stat-val {
+      font-family: var(--font-display);
+      font-size: 26px; font-weight: 700; line-height: 1.05;
+      color: var(--text);
+    }
+    .stat-val span { color: var(--gold-bright); }
+    .stat-lbl { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .1em; margin-top: 3px; }
+
+    /* ── SHARED SECTION HEADINGS ── */
+    .section { padding: 84px 0; }
+    h2 {
+      font-size: clamp(28px, 4.2vw, 46px); line-height: 1.06;
+      font-weight: 700; letter-spacing: -0.02em; text-transform: uppercase;
+    }
+    .section-head {
+      display: flex; align-items: flex-end; justify-content: space-between;
+      gap: 24px; margin-bottom: 36px;
+    }
+    .section-head p { max-width: 410px; color: var(--muted); font-size: 14px; }
+
+    /* ── PARTNER WEBSITES (4-SLOT GRID) ── */
+    .sites-section { padding: 72px 0 84px; background: var(--bg); }
+    .sites-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .site-card {
+      display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
+      background: linear-gradient(160deg, var(--surface-2), var(--surface));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 26px 24px;
+      transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+    }
+    .site-card:hover {
+      transform: translateY(-4px); border-color: var(--gold-bright);
+      box-shadow: 0 20px 46px rgba(0, 0, 0, 0.55);
+    }
+    .site-card.is-placeholder { border-style: dashed; border-color: rgba(240, 180, 41, 0.36); }
+    .site-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .site-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 4px 12px; border-radius: 999px;
+      font-family: var(--font-display);
+      font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+      background: var(--gold-soft); border: 1px solid var(--line); color: var(--gold-bright);
+    }
+    .site-badge.live::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--wa); }
+    .site-badge.pending { color: var(--muted); border-color: var(--line-subtle); background: rgba(255,255,255,.04); }
+    .site-icon {
+      width: 42px; height: 42px; border-radius: 50%;
+      border: 1px solid var(--line); display: grid; place-items: center;
+      color: var(--gold-bright); font-size: 18px; flex-shrink: 0;
+    }
+    .site-title {
+      font-family: var(--font-display);
+      font-size: 20px; font-weight: 700; color: var(--text); margin-top: 6px;
+      word-break: break-word;
+    }
+    .site-desc { font-size: 13px; color: var(--muted); margin-top: 6px; }
+    .site-url {
+      display: inline-block; margin-top: 10px;
+      font-family: var(--font-display); font-size: 12px; font-weight: 600;
+      color: var(--gold-bright); letter-spacing: .04em;
+    }
+    .site-card.is-placeholder .site-url { color: var(--muted); font-style: italic; }
+    .site-card .btn, .site-card .btn-outline { width: 100%; }
+
+    /* ── BENTO FLAGSHIP SHOWCASE (ADAPTED FROM BETWINS) ── */
+    .bento-section {
+      padding: 84px 0;
+      background:
+        radial-gradient(ellipse 50% 60% at 18% 50%, rgba(168, 22, 38, 0.14), transparent 70%),
+        radial-gradient(ellipse 45% 55% at 85% 45%, rgba(30, 80, 150, 0.14), transparent 70%),
+        var(--surface);
+      border-top: 1px solid var(--line-subtle);
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .bento-grid {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 22px;
+      align-items: center;
+    }
+    .bento-tall {
+      display: flex; flex-direction: column;
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden; text-align: left;
+      transition: transform .28s ease, border-color .28s ease, box-shadow .28s ease;
+    }
+    .bento-tall:hover {
+      transform: translateY(-5px); border-color: var(--gold-bright);
+      box-shadow: 0 24px 56px rgba(0, 0, 0, 0.6);
+    }
+    .bento-tall-img { width: 100%; aspect-ratio: 3/4; overflow: hidden; background: #000; }
+    .bento-tall-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+    .bento-tall:hover .bento-tall-img img { transform: scale(1.04); }
+    .bento-tall-body {
+      padding: 20px 22px; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      flex: 1; border-top: 1px solid var(--line-subtle);
+    }
+    .bento-tall-body strong {
+      display: block; font-family: var(--font-display); font-size: 20px; font-weight: 700; text-transform: uppercase;
+    }
+    .bento-tall-body span { font-size: 13px; color: var(--muted); }
+
+    .bento-stack { display: flex; flex-direction: column; gap: 22px; }
+    .bento-row-card {
+      display: grid; grid-template-columns: 1.18fr 1fr; align-items: center;
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden; text-align: left;
+      transition: transform .28s ease, border-color .28s ease, box-shadow .28s ease;
+    }
+    .bento-row-card:hover {
+      transform: translateY(-4px); border-color: var(--gold-bright);
+      box-shadow: 0 22px 48px rgba(0, 0, 0, 0.58);
+    }
+    .bento-row-img {
+      width: 100%; overflow: hidden;
+      display: flex; align-items: center; justify-content: center;
+      background: #080203;
+    }
+    .bento-row-img.is-bonus { aspect-ratio: 1080/929; background: #140305; }
+    .bento-row-img.is-trading { aspect-ratio: 1/1; background: #050101; }
+    .bento-row-img img {
+      width: 100%; height: 100%; object-fit: contain; object-position: center;
+      transition: transform .45s ease;
+    }
+    .bento-row-card:hover .bento-row-img img { transform: scale(1.02); }
+    .bento-row-body { padding: 24px 26px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+    .bento-tag {
+      display: inline-block; padding: 3px 10px; border-radius: 999px;
+      background: var(--gold-soft); border: 1px solid var(--line);
+      font-family: var(--font-display); font-size: 10px; font-weight: 700;
+      letter-spacing: .12em; text-transform: uppercase; color: var(--gold-bright);
+    }
+    .bento-row-body h3 { font-size: clamp(22px, 2.5vw, 28px); line-height: 1.1; text-transform: uppercase; }
+    .bento-row-body p { font-size: 13px; color: var(--muted); }
+    .bento-row-link {
+      margin-top: 6px;
+      font-family: var(--font-display); font-size: 12px; font-weight: 700;
+      letter-spacing: .08em; text-transform: uppercase; color: var(--gold-bright);
+    }
+
+    /* ── 6-POSTER GAME GALLERY (ALL EXACT 3:4) ── */
+    .games-section { padding: 84px 0; background: var(--bg); }
+    .games-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .poster-card {
+      position: relative; display: flex; flex-direction: column;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden; text-align: left;
+      transition: transform .26s ease, border-color .26s ease, box-shadow .26s ease;
+    }
+    .poster-card:hover {
+      transform: translateY(-6px); border-color: var(--gold-bright);
+      box-shadow: 0 24px 52px rgba(0, 0, 0, 0.65);
+    }
+    .poster-ribbon {
+      position: absolute; top: 12px; left: 12px; z-index: 2;
+      padding: 4px 11px; border-radius: 999px;
+      background: rgba(5, 5, 6, 0.85);
+      border: 1px solid var(--gold);
+      font-family: var(--font-display);
+      font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+      color: var(--gold-bright);
+      backdrop-filter: blur(6px);
+    }
+    .poster-img { width: 100%; aspect-ratio: 3/4; overflow: hidden; background: #000; }
+    .poster-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+    .poster-card:hover .poster-img img { transform: scale(1.04); }
+    .poster-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 14px 16px;
+      background: linear-gradient(180deg, var(--surface-2), var(--surface));
+      border-top: 1px solid var(--line-subtle);
+    }
+    .poster-meta strong {
+      display: block; font-family: var(--font-display);
+      font-size: 16px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em;
+    }
+    .poster-meta span { font-size: 12px; color: var(--muted); }
+    .poster-pill {
+      padding: 7px 14px; border-radius: 999px; flex-shrink: 0;
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #161004; font-family: var(--font-display);
+      font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+    }
+
+    /* ── 3-STEP ONBOARDING (DASHED GOLD RINGS + CONNECTORS FROM BETWINS) ── */
+    .steps-section {
+      padding: 86px 0;
+      background: var(--surface);
+      border-top: 1px solid var(--line-subtle);
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .steps-grid {
+      position: relative;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;
+      margin-top: 44px;
+    }
+    .step-card {
+      position: relative; text-align: center;
+      padding: 28px 22px;
+      background: var(--surface-2);
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--radius);
+    }
+    .step-card:not(:last-child)::after {
+      content: "→";
+      position: absolute; top: 52px; right: -22px; z-index: 2;
+      color: var(--gold); font-size: 20px; font-weight: 700;
+    }
+    .step-badge-wrap { position: relative; width: 84px; height: 84px; margin: 0 auto 18px; }
+    .step-icon {
+      width: 84px; height: 84px; border-radius: 50%;
+      border: 2px dashed rgba(240, 180, 41, 0.55);
+      background: var(--gold-soft);
+      display: grid; place-items: center;
+    }
+    .step-icon svg { width: 30px; height: 30px; color: var(--gold-bright); }
+    .step-num-pill {
+      position: absolute; top: -4px; right: -6px;
+      min-width: 30px; height: 30px; padding: 0 7px; border-radius: 999px;
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #161004;
+      font-family: var(--font-display); font-size: 12px; font-weight: 700;
+      display: grid; place-items: center;
+      box-shadow: 0 4px 12px rgba(240, 180, 41, 0.35);
+    }
+    .step-title {
+      font-family: var(--font-display);
+      font-size: 18px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em;
+      margin-bottom: 8px;
+    }
+    .step-desc { color: var(--muted); font-size: 13px; max-width: 290px; margin: 0 auto; }
+
+    /* ── ABOUT / OFFICIAL EMBLEM ── */
+    .story { background: #000000; border-bottom: 1px solid var(--line); }
+    .story-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 60px; align-items: center; }
+    .emblem-frame {
+      border: 1px solid var(--line); border-radius: var(--radius);
+      background: #000; padding: 14px;
+      box-shadow: 0 0 70px rgba(240, 180, 41, 0.14);
+    }
+    .emblem-frame img { width: 100%; height: auto; border-radius: 8px; }
+    .story-copy p { color: var(--muted); font-size: 15px; max-width: 530px; margin-bottom: 14px; }
+    .story-points { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 26px; }
+    .point { border-left: 2px solid var(--gold); padding-left: 14px; }
+    .point strong { display: block; font-family: var(--font-display); font-size: 14px; text-transform: uppercase; color: var(--text); }
+    .point span { font-size: 12px; color: var(--muted); }
+
+    /* ── WHY CHOOSE US & DIRECT CONTACT ── */
+    .why-section { padding: 84px 0; background: var(--surface); }
+    .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 52px; align-items: start; }
+    .why-item { display: flex; gap: 16px; margin-bottom: 24px; }
+    .why-icon {
+      width: 48px; height: 48px; min-width: 48px;
+      border: 1px solid var(--gold); border-radius: 50%;
+      background: var(--gold-soft);
+      display: grid; place-items: center; font-size: 20px;
+    }
+    .why-text strong {
+      display: block; font-family: var(--font-display);
+      font-size: 15px; text-transform: uppercase; letter-spacing: .04em; margin-bottom: 4px;
+    }
+    .why-text p { font-size: 13px; color: var(--muted); }
+    .why-cta-box {
+      background:
+        radial-gradient(circle at 50% 0%, rgba(240, 180, 41, 0.16), transparent 62%),
+        var(--surface-2);
+      border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 40px 30px; text-align: center;
+    }
+    .why-cta-box p { color: var(--muted); font-size: 14px; margin: 12px 0 26px; }
+    .why-cta-box .btn-row { justify-content: center; }
+
+    /* ── COMMUNITY STRIP ── */
+    .community {
+      padding: 78px 0;
+      background:
+        radial-gradient(ellipse 60% 80% at 85% 50%, rgba(240, 180, 41, 0.14), transparent 70%),
+        linear-gradient(120deg, #09090c, #14110a);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .community-inner { display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+    .community-copy { max-width: 580px; }
+    .community h2 { margin-bottom: 10px; }
+    .community p { color: var(--muted); font-size: 14px; }
+
+    /* ── FAQ ── */
+    .faq-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 60px; }
+    .faq-list details { border-bottom: 1px solid var(--line-subtle); }
+    .faq-list summary {
+      cursor: pointer; list-style: none; min-height: 56px; padding: 16px 0;
+      font-family: var(--font-display); font-size: 16px; font-weight: 600;
+      display: flex; justify-content: space-between; align-items: center; gap: 20px;
+    }
+    .faq-list summary::-webkit-details-marker { display: none; }
+    .faq-list summary::after { content: "+"; color: var(--gold); font-size: 22px; flex-shrink: 0; }
+    .faq-list details[open] summary::after { content: "−"; }
+    .faq-list details p { color: var(--muted); font-size: 14px; padding-bottom: 18px; }
+
+    /* ── FOOTER ── */
+    footer { padding: 44px 0 calc(28px + env(safe-area-inset-bottom)); background: #000000; border-top: 1px solid var(--line); }
+    .footer-top { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-bottom: 26px; flex-wrap: wrap; }
+    .footer-links { display: flex; gap: 22px; flex-wrap: wrap; color: var(--muted); font-size: 13px; }
+    .footer-links a { padding: 6px 0; }
+    .footer-links a:hover { color: var(--gold-bright); }
+    .fineprint {
+      border-top: 1px solid var(--line-subtle); padding-top: 18px;
+      color: #8b857a; font-size: 12px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    }
+    .age-warn {
+      background: rgba(255, 60, 60, 0.08); border: 1px solid rgba(255, 60, 60, 0.24);
+      border-radius: var(--radius-sm); padding: 12px 16px; margin-top: 16px;
+      text-align: center; color: #ff9292; font-size: 12px; font-weight: 600;
+    }
+
+    /* ── FLOATING CHAT + SCROLL-TO-TOP PROGRESS RING ── */
+    .float-chat {
+      position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom));
+      z-index: 45; display: flex; flex-direction: column; gap: 10px; align-items: center;
+    }
+    .float-chat a {
+      width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.65); transition: transform .2s;
+    }
+    .float-chat a:hover { transform: scale(1.08); }
+    .float-chat svg { width: 25px; height: 25px; fill: #fff; }
+    .fc-wa { background: var(--wa); }
+    .fc-tg { background: var(--tg); }
+
+    .scroll-top {
+      position: fixed; left: 16px; bottom: calc(16px + env(safe-area-inset-bottom));
+      z-index: 45; width: 46px; height: 46px; border-radius: 50%;
+      background: var(--surface-2); border: 1px solid var(--line);
+      display: grid; place-items: center; color: var(--gold-bright);
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.6);
+      opacity: 0; pointer-events: none; transform: translateY(10px);
+      transition: opacity .25s ease, transform .25s ease;
+    }
+    .scroll-top.show { opacity: 1; pointer-events: auto; transform: none; }
+    .scroll-top svg.ring { position: absolute; inset: -1px; width: 46px; height: 46px; transform: rotate(-90deg); }
+    .scroll-top circle { fill: none; stroke: var(--gold); stroke-width: 2.5; stroke-dasharray: 126; stroke-dashoffset: 126; }
+    .scroll-top span { font-size: 16px; font-weight: 700; position: relative; z-index: 1; line-height: 1; }
+
+    /* ── MODAL ── */
+    .modal-overlay {
+      position: fixed; inset: 0; z-index: 100; padding: 20px;
+      background: rgba(0, 0, 0, 0.88); backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      display: flex; align-items: center; justify-content: center;
+      opacity: 0; pointer-events: none; transition: opacity .25s ease;
+    }
+    .modal-overlay.open { opacity: 1; pointer-events: auto; }
+    .modal-box {
+      position: relative; width: 100%; max-width: 410px; text-align: center;
+      background: #0c0c10; border: 1px solid var(--gold); border-radius: 16px;
+      padding: 36px 28px; transform: translateY(18px); transition: transform .25s ease;
+      box-shadow: 0 40px 100px rgba(0, 0, 0, 0.9);
+    }
+    .modal-overlay.open .modal-box { transform: none; }
+    .modal-logo { width: 185px; margin: 0 auto 12px; mix-blend-mode: lighten; }
+    .modal-title { font-family: var(--font-display); font-size: 24px; font-weight: 700; text-transform: uppercase; margin-bottom: 6px; }
+    .modal-sub { color: var(--muted); font-size: 13px; margin-bottom: 22px; }
+    .modal-btns { display: flex; flex-direction: column; gap: 12px; }
+    .modal-btn {
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      width: 100%; min-height: 50px; padding: 14px 20px; border-radius: 999px;
+      font-family: var(--font-display);
+      font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+      transition: transform .2s, filter .2s;
+    }
+    .modal-btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
+    .modal-btn svg { width: 20px; height: 20px; fill: currentColor; flex-shrink: 0; }
+    .modal-close {
+      position: absolute; top: 10px; right: 12px; min-width: 44px; min-height: 44px;
+      display: grid; place-items: center; color: var(--muted); font-size: 22px;
+    }
+    .modal-close:hover { color: var(--text); }
+    .modal-note { margin-top: 16px; font-size: 11px; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
+
+    /* ── SCROLL REVEAL ── */
+    .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .55s ease, transform .55s ease; }
+    .js .reveal.visible { opacity: 1; transform: none; }
+
+    /* ── RESPONSIVE BREAKPOINTS (TESTED FOR TABLET & PHONE) ── */
+    @media (max-width: 1024px) {
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .sites-grid { grid-template-columns: repeat(2, 1fr); }
+      .bento-grid { grid-template-columns: 1fr; }
+      .bento-tall { max-width: 520px; width: 100%; margin: 0 auto; }
+      .bento-tall-img { aspect-ratio: 3/4; }
+      .bento-tall-img img { object-fit: contain; background: #05080d; }
+    }
+    @media (max-width: 900px) {
+      .nav-links {
+        display: none; position: absolute; top: 76px; left: 0; right: 0;
+        background: #0a0a0d; padding: 16px 22px 24px;
+        border-bottom: 1px solid var(--line);
+        flex-direction: column; align-items: stretch; gap: 2px;
+        box-shadow: 0 24px 50px rgba(0, 0, 0, 0.75);
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a {
+        min-height: 46px; display: flex; align-items: center;
+        border-bottom: 1px solid var(--line-subtle); font-size: 15px;
+      }
+      .nav-links a:last-child { border-bottom: none; }
+      .menu-btn { display: inline-flex; }
+      .nav-cta { display: none; }
+
+      .hero { padding: 40px 0 82px; }
+      .hero-grid { grid-template-columns: 1fr; text-align: center; gap: 28px; }
+      .hero-logo-stage { order: -1; padding: 6px 0 0; }
+      .hero-copy { margin-left: auto; margin-right: auto; }
+      .hero .btn-row { justify-content: center; }
+
+      .story-grid, .faq-grid, .why-grid { grid-template-columns: 1fr; gap: 32px; }
+      .section-head { flex-direction: column; align-items: flex-start; }
+      .steps-grid { grid-template-columns: 1fr; gap: 20px; }
+      .step-card:not(:last-child)::after {
+        content: "↓"; top: auto; bottom: -21px; right: 50%; transform: translateX(50%);
+      }
+      .games-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    }
+    @media (max-width: 640px) {
+      .wrap { width: calc(100% - 28px); }
+      .nav { height: 68px; }
+      .nav-links { top: 68px; }
+      .brand-logo-img { height: 34px; }
+      .stats-strip { margin-top: -40px; }
+      .stats-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+      .sites-grid { grid-template-columns: 1fr; }
+      .stat-card { padding: 14px 12px; gap: 10px; flex-direction: column; text-align: center; }
+      .stat-icon { width: 40px; height: 40px; min-width: 40px; font-size: 17px; }
+      .stat-val { font-size: 22px; }
+      .stat-lbl { font-size: 10px; }
+
+      .bento-row-card { grid-template-columns: 1fr; }
+      .bento-row-img { width: 100%; }
+      .bento-row-body { padding: 20px 18px; }
+      .bento-tall-body { flex-direction: column; align-items: flex-start; padding: 18px; }
+
+      .poster-bar { flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px; }
+      .section, .sites-section, .bento-section, .games-section, .steps-section, .why-section, .community { padding: 58px 0; }
+      .story-points { grid-template-columns: 1fr; }
+      .community-inner { flex-direction: column; align-items: flex-start; }
+      .hero .btn-row .btn, .hero .btn-row .btn-outline,
+      .community .btn-row .btn, .why-cta-box .btn-row .btn { flex: 1 1 140px; }
+      .float-chat a { width: 48px; height: 48px; }
+      .scroll-top { width: 42px; height: 42px; }
+      .scroll-top svg.ring { width: 42px; height: 42px; }
+      footer { padding-bottom: calc(86px + env(safe-area-inset-bottom)); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .js .reveal { opacity: 1; transform: none; transition: none; }
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topline"></div>
+
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Vasuki Exchange home">
+        <img class="brand-logo-img" src="images/logo-small.jpg" alt="Vasuki Exchange gold trident logo" width="400" height="200">
+        <span class="brand-text">
+          <strong data-brand-short>Vasuki</strong>
+          <small>Exchange</small>
+        </span>
+      </a>
+      <nav class="nav-links" id="site-nav" aria-label="Main navigation">
+        <a href="#websites">Websites</a>
+        <a href="#featured">Featured</a>
+        <a href="#games">Games</a>
+        <a href="#howitworks">How It Works</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <button type="button" class="btn nav-cta trigger-modal">Get ID Now →</button>
+      <button type="button" class="menu-btn" id="menu-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ════════════ HERO ════════════ -->
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow-split">
+            <span class="eyebrow-pill">Play</span>
+            <span>Cricket • Aviator • Color Trading • Casino</span>
+          </div>
+          <h1>Play With <em>Power.</em><br>Win With Vasuki.</h1>
+          <p class="hero-copy">Welcome to <span data-brand-full>Vasuki Exchange</span>. Get instant access to live cricket arenas, Aviator crash games, Color Trading, Dragon Tiger, roulette, and slots under one trusted ID.</p>
+          <div class="btn-row">
+            <button type="button" class="btn trigger-modal">Get ID Now →</button>
+            <a class="btn-outline" href="#games">Explore Games</a>
+          </div>
+          <a class="hero-wa js-wa-link" href="https://wa.me/919076859056" target="_blank" rel="noopener noreferrer">
+            📱 WhatsApp: <span data-wa-display>+91 90768 59056</span>
+          </a>
+        </div>
+        <div class="hero-logo-stage">
+          <img src="images/logo-wide.jpg" alt="Vasuki Exchange official golden trident logo" width="1200" height="600">
+          <a class="hero-domain-pill js-site-link" href="https://www.vasukiexchange.com" target="_blank" rel="noopener noreferrer">
+            🌐 <span data-domain>vasukiexchange.com</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════ OVERLAPPING 4-CARD STATS STRIP ════════════ -->
+    <div class="stats-strip" aria-label="Platform highlights">
+      <div class="wrap stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon" aria-hidden="true">🎁</div>
+          <div>
+            <div class="stat-val" data-count-target="10" data-count-suffix="%">10<span>%</span></div>
+            <div class="stat-lbl">Joining Bonus</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" aria-hidden="true">🎮</div>
+          <div>
+            <div class="stat-val" data-count-target="8" data-count-suffix="+">8<span>+</span></div>
+            <div class="stat-lbl">Top Game Modes</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" aria-hidden="true">⚡</div>
+          <div>
+            <div class="stat-val">&lt;2<span>m</span></div>
+            <div class="stat-lbl">Fast Payouts</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" aria-hidden="true">💬</div>
+          <div>
+            <div class="stat-val">24<span>/7</span></div>
+            <div class="stat-lbl">Live Support</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════ PARTNER WEBSITES (4 SLOTS) ════════════ -->
+    <section class="sites-section" id="websites">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow-split">
+              <span class="eyebrow-pill">Links</span>
+              <span>Partner Platforms</span>
+            </div>
+            <h2>Access Our<br>Partner Websites.</h2>
+          </div>
+          <p>Access our four partner website platforms below — links go live as each one is added.</p>
+        </div>
+
+        <div class="sites-grid reveal" id="partner-sites-grid">
+          <!-- Populated dynamically from SITE_CONFIG.partnerSites (with static fallbacks below) -->
+          <article class="site-card">
+            <div>
+              <div class="site-top">
+                <span class="site-badge live">Live</span>
+                <span class="site-icon" aria-hidden="true">🌐</span>
+              </div>
+              <div class="site-title">Lordsx</div>
+              <p class="site-desc">Access live exchange markets and gaming on Lordsx.</p>
+              <span class="site-url">lordsx.com</span>
+            </div>
+            <a class="btn" href="https://lordsx.com" target="_blank" rel="noopener noreferrer">Visit Website →</a>
+          </article>
+
+          <article class="site-card">
+            <div>
+              <div class="site-top">
+                <span class="site-badge live">Live</span>
+                <span class="site-icon" aria-hidden="true">🌐</span>
+              </div>
+              <div class="site-title">Skyexch</div>
+              <p class="site-desc">Play sports and casino markets on Skyexch.</p>
+              <span class="site-url">skyexch.vip</span>
+            </div>
+            <a class="btn" href="https://skyexch.vip" target="_blank" rel="noopener noreferrer">Visit Website →</a>
+          </article>
+
+          <article class="site-card is-placeholder">
+            <div>
+              <div class="site-top">
+                <span class="site-badge pending">Slot 3</span>
+                <span class="site-icon" aria-hidden="true">🔗</span>
+              </div>
+              <div class="site-title">Website Link 3</div>
+              <p class="site-desc">Reserved slot for your third website link.</p>
+              <span class="site-url">Link will be added soon</span>
+            </div>
+            <button type="button" class="btn-outline trigger-modal">Get ID on Support →</button>
+          </article>
+
+          <article class="site-card is-placeholder">
+            <div>
+              <div class="site-top">
+                <span class="site-badge pending">Slot 4</span>
+                <span class="site-icon" aria-hidden="true">🔗</span>
+              </div>
+              <div class="site-title">Website Link 4</div>
+              <p class="site-desc">Reserved slot for your fourth website link.</p>
+              <span class="site-url">Link will be added soon</span>
+            </div>
+            <button type="button" class="btn-outline trigger-modal">Get ID on Support →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════ BENTO FLAGSHIP SHOWCASE (BETWINS-INSPIRED) ════════════ -->
+    <section class="bento-section" id="featured">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow-split">
+              <span class="eyebrow-pill">Trending</span>
+              <span>Flagship Highlights</span>
+            </div>
+            <h2>Top Arenas &amp;<br>Welcome Offer.</h2>
+          </div>
+          <p>Cricket, Color Trading, and your 10% joining bonus brought together in one quick-access layout.</p>
+        </div>
+
+        <div class="bento-grid">
+          <button type="button" class="bento-tall reveal trigger-modal" aria-label="Get ID for Cricket Games">
+            <span class="bento-tall-img">
+              <img src="images/cricket.jpg" alt="Vasuki Exchange Cricket Games — The Ultimate Arena" loading="lazy" decoding="async" width="960" height="1280">
+            </span>
+            <span class="bento-tall-body">
+              <span>
+                <strong>Cricket Games</strong>
+                <span>The Ultimate Arena — live match markets &amp; 24/7 support</span>
+              </span>
+              <span class="poster-pill">Get Cricket ID</span>
+            </span>
+          </button>
+
+          <div class="bento-stack">
+            <button type="button" class="bento-row-card reveal trigger-modal" aria-label="Claim 10% joining bonus">
+              <span class="bento-row-img is-bonus">
+                <img src="images/bonus.jpg" alt="Get 10% Joining Bonus on Vasuki Exchange" loading="lazy" decoding="async" width="1080" height="929">
+              </span>
+              <span class="bento-row-body">
+                <span class="bento-tag">Welcome Offer</span>
+                <h3>Get <span data-bonus-pct>10%</span> Joining Bonus</h3>
+                <p>Activate your new ID and unlock a 10% joining bonus on your first deposit across sports, casino, and crash games.</p>
+                <span class="bento-row-link">Claim Bonus →</span>
+              </span>
+            </button>
+
+            <button type="button" class="bento-row-card reveal trigger-modal" aria-label="Start Color Trading">
+              <span class="bento-row-img is-trading">
+                <img src="images/color-trading.jpg" alt="Vasuki Exchange Color Trading — Green, Red, Purple" loading="lazy" decoding="async" width="960" height="960">
+              </span>
+              <span class="bento-row-body">
+                <span class="bento-tag">Fast Rounds</span>
+                <h3>Color Trading</h3>
+                <p>Green, Red, or Purple — play rapid prediction rounds with live chart visuals inside the same Vasuki wallet.</p>
+                <span class="bento-row-link">Play Now →</span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════ 6-POSTER GAME GALLERY (ALL EXACT 3:4) ════════════ -->
+    <section class="games-section" id="games">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow-split">
+              <span class="eyebrow-pill">Explore</span>
+              <span>All Game Modes</span>
+            </div>
+            <h2>Top Games on<br>Vasuki Exchange.</h2>
+          </div>
+          <p>Tap any card to request your instant ID via WhatsApp or Telegram. Every poster uses the exact same 3:4 ratio for clean mobile scrolling.</p>
+        </div>
+
+        <div class="games-grid">
+          <button type="button" class="poster-card reveal trigger-modal" aria-label="Get ID for Aviator crash game">
+            <span class="poster-ribbon">Up to 100x</span>
+            <span class="poster-img">
+              <img src="images/game-aviator.jpg" alt="Vasuki Exchange Aviator online crash game up to 100x" loading="lazy" decoding="async" width="800" height="1067">
+            </span>
+            <span class="poster-bar">
+              <span class="poster-meta"><strong>Aviator</strong><span>Online Crash Game</span></span>
+              <span class="poster-pill">Play Now</span>
+            </span>
+          </button>
+
+          <button type="button" class="poster-card reveal trigger-modal" aria-label="Get ID for Dragon Tiger">
+            <span class="poster-ribbon">Live</span>
+            <span class="poster-img">
+              <img src="images/game-dragon-tiger.jpg" alt="Vasuki Exchange Dragon Tiger live card game" loading="lazy" decoding="async" width="800" height="1067">
+            </span>
+            <span class="poster-bar">
+              <span class="poster-meta"><strong>Dragon Tiger</strong><span>Fast Live Card Battle</span></span>
+              <span class="poster-pill">Play Now</span>
+            </span>
+          </button>
+
+          <button type="button" class="poster-card reveal trigger-modal" aria-label="Get ID for Live Casino and Slots">
+            <span class="poster-ribbon">Popular</span>
+            <span class="poster-img">
+              <img src="images/game-casino-slots.jpg" alt="Vasuki Exchange Live Casino, Roulette and 777 Slots" loading="lazy" decoding="async" width="800" height="1067">
+            </span>
+            <span class="poster-bar">
+              <span class="poster-meta"><strong>Casino &amp; Slots</strong><span>Roulette, Dice &amp; 777</span></span>
+              <span class="poster-pill">Play Now</span>
+            </span>
+          </button>
+
+          <button type="button" class="poster-card reveal trigger-modal" aria-label="Get ID for Football sports markets">
+            <span class="poster-ribbon">Sports</span>
+            <span class="poster-img">
+              <img src="images/game-football.jpg" alt="Vasuki Exchange Football sports arena" loading="lazy" decoding="async" width="800" height="1067">
+            </span>
+            <span class="poster-bar">
+              <span class="poster-meta"><strong>Football</strong><span>Live Match Markets</span></span>
+              <span class="poster-pill">Play Now</span>
+            </span>
+          </button>
+
+          <button type="button" class="poster-card reveal trigger-modal" aria-label="Get ID for Royal Roulette and cards">
+            <span class="poster-ribbon">Classic</span>
+            <span class="poster-img">
+              <img src="images/game-roulette.jpg" alt="Vasuki Exchange Ultimate Gaming Experience roulette and cards" loading="lazy" decoding="async" width="800" height="1067">
+            </span>
+            <span class="poster-bar">
+              <span class="poster-meta"><strong>Royal Roulette</strong><span>Cards &amp; Table Classics</span></span>
+              <span class="poster-pill">Play Now</span>
+            </span>
+          </button>
+
+          <button type="button" class="poster-card reveal trigger-modal" aria-label="Get ID for Spin Wheel and Arcade games">
+            <span class="poster-ribbon">Jackpot</span>
+            <span class="poster-img">
+              <img src="images/game-arcade-wheel.jpg" alt="Vasuki Exchange Spin Wheel, Chicken Road, Lottery and Jackpots" loading="lazy" decoding="async" width="800" height="1067">
+            </span>
+            <span class="poster-bar">
+              <span class="poster-meta"><strong>Spin &amp; Win</strong><span>Wheel, Arcade &amp; Lottery</span></span>
+              <span class="poster-pill">Play Now</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════ 3-STEP ONBOARDING ════════════ -->
+    <section class="steps-section" id="howitworks">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow-split">
+              <span class="eyebrow-pill">Steps</span>
+              <span>Simple Process</span>
+            </div>
+            <h2>Get Your ID<br>in 3 Steps.</h2>
+          </div>
+          <p>No complicated forms or waiting around. Reach support, activate your account, and start playing in minutes.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <div class="step-badge-wrap">
+              <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+              <span class="step-num-pill">01</span>
+            </div>
+            <div class="step-title">Contact Us</div>
+            <p class="step-desc">Message our 24/7 support desk directly on WhatsApp or Telegram for an immediate response.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-badge-wrap">
+              <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg></div>
+              <span class="step-num-pill">02</span>
+            </div>
+            <div class="step-title">Pick Your Games</div>
+            <p class="step-desc">Share your name and preferred platform — setup takes less than a minute.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-badge-wrap">
+              <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></div>
+              <span class="step-num-pill">03</span>
+            </div>
+            <div class="step-title">Claim Bonus &amp; Play</div>
+            <p class="step-desc">Receive your login details, activate your <span data-bonus-pct>10%</span> joining bonus, and jump into the action.</p>
+          </div>
+        </div>
+
+        <div style="text-align:center;margin-top:38px">
+          <button type="button" class="btn trigger-modal">Get My Vasuki ID →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════ ABOUT / OFFICIAL WEBSITE EMBLEM ════════════ -->
+    <section class="section story" id="about">
+      <div class="wrap story-grid">
+        <div class="emblem-frame reveal">
+          <img src="images/emblem-site.jpg" alt="Vasuki Exchange official website www.vasukiexchange.com" loading="lazy" decoding="async" width="960" height="960">
+        </div>
+        <div class="story-copy reveal">
+          <div class="eyebrow-split">
+            <span class="eyebrow-pill">About</span>
+            <span>Official Brand</span>
+          </div>
+          <h2>One Name.<br>Complete Gaming.</h2>
+          <p><span data-brand-full>Vasuki Exchange</span> brings cricket, football, Aviator, Color Trading, Dragon Tiger, roulette, slots, and arcade jackpots together under one reliable ID.</p>
+          <p>For queries or official links, visit <a class="js-site-link" href="https://www.vasukiexchange.com" target="_blank" rel="noopener noreferrer" style="color:var(--gold-bright);font-weight:700;text-decoration:underline"><span data-domain-full>www.vasukiexchange.com</span></a> or reach our support team anytime.</p>
+          <div class="story-points">
+            <div class="point"><strong>Trusted Platform</strong><span>Safe deposits &amp; withdrawals.</span></div>
+            <div class="point"><strong>24/7 Support</strong><span>Real team, fast replies.</span></div>
+            <div class="point"><strong><span data-bonus-pct>10%</span> Bonus</strong><span>Welcome offer for new IDs.</span></div>
+            <div class="point"><strong>All-In-One ID</strong><span>Sports, trading &amp; casino.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════ WHY CHOOSE US ════════════ -->
+    <section class="why-section" id="why">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow-split">
+              <span class="eyebrow-pill">Why Us</span>
+              <span>Speed &amp; Reliability</span>
+            </div>
+            <h2>Built for Smooth<br>Everyday Play.</h2>
+          </div>
+        </div>
+        <div class="why-grid">
+          <div>
+            <div class="why-item reveal">
+              <div class="why-icon" aria-hidden="true">⚡</div>
+              <div class="why-text"><strong>Instant ID Activation</strong><p>Get your Vasuki Exchange credentials right after messaging support.</p></div>
+            </div>
+            <div class="why-item reveal">
+              <div class="why-icon" aria-hidden="true">💸</div>
+              <div class="why-text"><strong>Fast Deposits &amp; Payouts</strong><p>UPI, Paytm, Google Pay, PhonePe, and bank transfers supported.</p></div>
+            </div>
+            <div class="why-item reveal">
+              <div class="why-icon" aria-hidden="true">🔒</div>
+              <div class="why-text"><strong>Private &amp; Secure</strong><p>Account details and transactions are kept strictly confidential.</p></div>
+            </div>
+            <div class="why-item reveal">
+              <div class="why-icon" aria-hidden="true">🎁</div>
+              <div class="why-text"><strong><span data-bonus-pct>10%</span> Joining Bonus</strong><p>Start your new ID with extra balance from your very first deposit.</p></div>
+            </div>
+          </div>
+          <div class="why-cta-box reveal">
+            <div class="eyebrow-split" style="margin-bottom:8px">
+              <span class="eyebrow-pill">Direct</span>
+              <span>Instant Help</span>
+            </div>
+            <h2 style="font-size:clamp(24px,3.6vw,36px);margin:8px 0">Get Your<br>ID Today.</h2>
+            <p>These buttons open WhatsApp or Telegram directly so you can reach support in one tap on mobile.</p>
+            <div class="btn-row">
+              <a class="btn btn-wa js-wa-link" href="#" target="_blank" rel="noopener noreferrer">📱 WhatsApp</a>
+              <a class="btn btn-tg js-tg-link" href="#" target="_blank" rel="noopener noreferrer">✈️ Telegram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════ COMMUNITY ════════════ -->
+    <section class="community" id="community">
+      <div class="wrap community-inner reveal">
+        <div class="community-copy">
+          <div class="eyebrow-split">
+            <span class="eyebrow-pill">Community</span>
+            <span>Stay Connected</span>
+          </div>
+          <h2>Daily Updates &amp;<br>Exclusive Offers.</h2>
+          <p>Connect with <span data-brand-full>Vasuki Exchange</span> on WhatsApp and Telegram for match updates, bonus announcements, and 24/7 support.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-wa js-wa-link" href="#" target="_blank" rel="noopener noreferrer">📱 WhatsApp</a>
+          <a class="btn btn-tg js-tg-link" href="#" target="_blank" rel="noopener noreferrer">✈️ Telegram</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════ FAQ ════════════ -->
+    <section class="section" id="faq">
+      <div class="wrap faq-grid">
+        <div class="reveal">
+          <div class="eyebrow-split">
+            <span class="eyebrow-pill">FAQ</span>
+            <span>Quick Answers</span>
+          </div>
+          <h2>Good to<br>Know.</h2>
+        </div>
+        <div class="faq-list reveal">
+          <details><summary>What games are available on <span data-brand-full>Vasuki Exchange</span>?</summary><p>You get access to Cricket Games, Football markets, Aviator crash game, Color Trading, Dragon Tiger, Royal Roulette, Live Casino, 777 Slots, Spin Wheel, and arcade games — all in one ID.</p></details>
+          <details><summary>How do I claim the <span data-bonus-pct>10%</span> joining bonus?</summary><p>Contact our team on WhatsApp or Telegram to create your ID and make your first deposit to receive the 10% joining bonus.</p></details>
+          <details><summary>Where can I find all partner website links?</summary><p>All four partner website slots are listed in the Websites section above and activate as each link is confirmed.</p></details>
+          <details><summary>What payment methods are supported?</summary><p>UPI, Paytm, Google Pay, PhonePe, and bank transfers are supported for deposits and withdrawals.</p></details>
+          <details><summary>How fast is support available?</summary><p>Our support team is available 24/7 directly via WhatsApp and Telegram.</p></details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════════════ FOOTER ════════════ -->
+  <footer>
+    <div class="wrap">
+      <div class="footer-top">
+        <a class="brand" href="#home">
+          <img class="brand-logo-img" src="images/logo-small.jpg" alt="Vasuki Exchange logo" loading="lazy" decoding="async" width="400" height="200">
+          <span class="brand-text">
+            <strong data-brand-short>Vasuki</strong>
+            <small>Exchange</small>
+          </span>
+        </a>
+        <div class="footer-links">
+          <a href="#websites">Websites</a>
+          <a href="#featured">Featured</a>
+          <a href="#games">Games</a>
+          <a href="#howitworks">How It Works</a>
+          <a href="#about">About</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </div>
+      <div class="fineprint">
+        <span>© <span id="year"></span> <span data-brand-full>Vasuki Exchange</span> · <a class="js-site-link" href="https://www.vasukiexchange.com" target="_blank" rel="noopener noreferrer"><span data-domain-full>www.vasukiexchange.com</span></a></span>
+        <span>Cricket • Aviator • Color Trading • Dragon Tiger • Casino</span>
+      </div>
+      <div class="age-warn">⚠️ This website is intended only for users aged 18 and above. Please play responsibly.</div>
+    </div>
+  </footer>
+
+  <!-- ════════════ SCROLL-TO-TOP PROGRESS RING (FROM BETWINS) ════════════ -->
+  <button type="button" class="scroll-top" id="scroll-top" aria-label="Scroll back to top">
+    <svg class="ring" viewBox="0 0 46 46" aria-hidden="true"><circle id="scroll-ring" cx="23" cy="23" r="20"/></svg>
+    <span aria-hidden="true">↑</span>
+  </button>
+
+  <!-- ════════════ FLOATING CHAT ════════════ -->
+  <div class="float-chat">
+    <a class="fc-wa js-wa-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.1c-.25.69-1.45 1.32-2 1.37-.51.05-.99.24-3.33-.69-2.82-1.11-4.6-3.99-4.74-4.18-.14-.19-1.13-1.5-1.13-2.86 0-1.36.71-2.03.97-2.31.25-.28.55-.35.74-.35h.53c.17 0 .4-.06.62.48.23.55.78 1.9.85 2.04.07.14.11.3.02.49-.09.19-.14.3-.28.46-.14.17-.29.37-.41.5-.14.14-.28.29-.12.57.16.28.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.22 1.37.28.14.44.12.6-.07.17-.19.7-.81.88-1.09.19-.28.37-.23.62-.14.26.09 1.62.76 1.9.9.28.14.46.21.53.33.07.11.07.66-.18 1.35z"/></svg>
+    </a>
+    <a class="fc-tg js-tg-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="Open Telegram">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 15.17l-.4 4.17c.58 0 .83-.25 1.13-.55l2.7-2.58 5.6 4.1c1.03.57 1.76.27 2.04-.95l3.7-17.3c.34-1.52-.55-2.12-1.55-1.75L1.3 9.7c-1.48.58-1.46 1.4-.26 1.77l5.6 1.75L19.7 5.05c.6-.4 1.16-.18.7.22"/></svg>
+    </a>
+  </div>
+
+  <!-- ════════════ CONTACT MODAL ════════════ -->
+  <div class="modal-overlay" id="id-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">✕</button>
+      <img class="modal-logo" src="images/logo-small.jpg" alt="Vasuki Exchange logo" width="400" height="200">
+      <div class="modal-title" id="modal-title">Get Your ID</div>
+      <div class="modal-sub">Choose how you'd like to reach <span data-brand-full>Vasuki Exchange</span> support.</div>
+      <div class="modal-btns">
+        <a class="modal-btn btn-wa js-wa-link" id="modal-wa" href="#" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.1c-.25.69-1.45 1.32-2 1.37-.51.05-.99.24-3.33-.69-2.82-1.11-4.6-3.99-4.74-4.18-.14-.19-1.13-1.5-1.13-2.86 0-1.36.71-2.03.97-2.31.25-.28.55-.35.74-.35h.53c.17 0 .4-.06.62.48.23.55.78 1.9.85 2.04.07.14.11.3.02.49-.09.19-.14.3-.28.46-.14.17-.29.37-.41.5-.14.14-.28.29-.12.57.16.28.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.22 1.37.28.14.44.12.6-.07.17-.19.7-.81.88-1.09.19-.28.37-.23.62-.14.26.09 1.62.76 1.9.9.28.14.46.21.53.33.07.11.07.66-.18 1.35z"/></svg>
+          WhatsApp
+        </a>
+        <a class="modal-btn btn-tg js-tg-link" id="modal-tg" href="#" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 15.17l-.4 4.17c.58 0 .83-.25 1.13-.55l2.7-2.58 5.6 4.1c1.03.57 1.76.27 2.04-.95l3.7-17.3c.34-1.52-.55-2.12-1.55-1.75L1.3 9.7c-1.48.58-1.46 1.4-.26 1.77l5.6 1.75L19.7 5.05c.6-.4 1.16-.18.7.22"/></svg>
+          Telegram
+        </a>
+      </div>
+      <div class="modal-note">🔒 Secure • Instant ID • <span data-bonus-pct>10%</span> Bonus</div>
+    </div>
+  </div>
+
+  <script>
+    /* ═══════════════════════════════════════════════════
+       SITE CONFIGURATION — Update links & placeholders here
+       ═══════════════════════════════════════════════════ */
+    const SITE_CONFIG = {
+      brandShort: "Vasuki",
+      brandFull: "Vasuki Exchange",
+      domain: "vasukiexchange.com",
+      domainFull: "www.vasukiexchange.com",
+      websiteUrl: "https://www.vasukiexchange.com",
+      whatsappNumber: "919076859056",          // +91-9076859056
+      whatsappDisplay: "+91 90768 59056",      // Displayed in hero
+      whatsappMessage: "Hi! I want to get my Vasuki Exchange ID. Please assist me.",
+      telegramLink: "https://t.me/yourchannel", // Placeholder — replace once provided
+      bonusPct: "10%",
+
+      // 4 Partner website slots (2 live + 2 reserved placeholders)
+      partnerSites: [
+        {
+          name: "Lordsx",
+          badge: "Live",
+          icon: "🌐",
+          description: "Access live exchange markets and gaming on Lordsx.",
+          displayUrl: "lordsx.com",
+          url: "https://lordsx.com",
+          cta: "Visit Website →"
+        },
+        {
+          name: "Skyexch",
+          badge: "Live",
+          icon: "🌐",
+          description: "Play sports and casino markets on Skyexch.",
+          displayUrl: "skyexch.vip",
+          url: "https://skyexch.vip",
+          cta: "Visit Website →"
+        },
+        {
+          name: "Website Link 3",
+          badge: "Slot 3",
+          icon: "🔗",
+          description: "Reserved slot for your third website link.",
+          displayUrl: "Link will be added soon",
+          url: "",
+          cta: "Get ID on Support →"
+        },
+        {
+          name: "Website Link 4",
+          badge: "Slot 4",
+          icon: "🔗",
+          description: "Reserved slot for your fourth website link.",
+          displayUrl: "Link will be added soon",
+          url: "",
+          cta: "Get ID on Support →"
+        }
+      ]
+    };
+
+    // ── Apply contact & brand values ──
+    const waUrl = "https://wa.me/" + SITE_CONFIG.whatsappNumber + "?text=" + encodeURIComponent(SITE_CONFIG.whatsappMessage);
+    document.querySelectorAll('[data-brand-short]').forEach(el => el.textContent = SITE_CONFIG.brandShort);
+    document.querySelectorAll('[data-brand-full]').forEach(el => el.textContent = SITE_CONFIG.brandFull);
+    document.querySelectorAll('[data-domain]').forEach(el => el.textContent = SITE_CONFIG.domain);
+    document.querySelectorAll('[data-domain-full]').forEach(el => el.textContent = SITE_CONFIG.domainFull);
+    document.querySelectorAll('[data-wa-display]').forEach(el => el.textContent = SITE_CONFIG.whatsappDisplay);
+    document.querySelectorAll('[data-bonus-pct]').forEach(el => el.textContent = SITE_CONFIG.bonusPct);
+    document.querySelectorAll('.js-wa-link').forEach(el => el.href = waUrl);
+    document.querySelectorAll('.js-tg-link').forEach(el => el.href = SITE_CONFIG.telegramLink);
+    document.querySelectorAll('.js-site-link').forEach(el => el.href = SITE_CONFIG.websiteUrl);
+
+    // ── Render Partner / Placeholder Website Cards ──
+    const sitesGrid = document.getElementById('partner-sites-grid');
+    if (sitesGrid && Array.isArray(SITE_CONFIG.partnerSites)) {
+      sitesGrid.innerHTML = SITE_CONFIG.partnerSites.map(function (site) {
+        var isLive = Boolean(site.url && site.url.trim());
+        var actionHtml = isLive
+          ? '<a class="btn" href="' + site.url + '" target="_blank" rel="noopener noreferrer">' + site.cta + '</a>'
+          : '<button type="button" class="btn-outline trigger-modal">' + site.cta + '</button>';
+        return (
+          '<article class="site-card' + (isLive ? '' : ' is-placeholder') + '">' +
+            '<div>' +
+              '<div class="site-top">' +
+                '<span class="site-badge ' + (isLive ? 'live' : 'pending') + '">' + site.badge + '</span>' +
+                '<span class="site-icon" aria-hidden="true">' + site.icon + '</span>' +
+              '</div>' +
+              '<div class="site-title">' + site.name + '</div>' +
+              '<p class="site-desc">' + site.description + '</p>' +
+              '<span class="site-url">' + site.displayUrl + '</span>' +
+            '</div>' +
+            actionHtml +
+          '</article>'
+        );
+      }).join('');
+    }
+
+    // ── Accessible Modal with focus trap ──
+    var modal = document.getElementById('id-modal');
+    var modalClose = document.getElementById('modal-close');
+    var lastFocused = null;
+
+    function openModal(e) {
+      if (e) e.stopPropagation();
+      lastFocused = document.activeElement;
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      modalClose.focus();
+    }
+    function closeModal() {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+    }
+
+    modalClose.addEventListener('click', closeModal);
+    modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+    document.getElementById('modal-wa').addEventListener('click', closeModal);
+    document.getElementById('modal-tg').addEventListener('click', closeModal);
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+      if (e.key === 'Tab' && modal.classList.contains('open')) {
+        var focusables = modal.querySelectorAll('button, a[href]');
+        var first = focusables[0];
+        var last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    });
+    document.querySelectorAll('.trigger-modal').forEach(function (el) {
+      el.addEventListener('click', openModal);
+    });
+
+    // ── Mobile navigation ──
+    var menuBtn = document.getElementById('menu-btn');
+    var siteNav = document.getElementById('site-nav');
+    function closeNav() {
+      siteNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.textContent = '☰';
+    }
+    menuBtn.addEventListener('click', function () {
+      var open = siteNav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.textContent = open ? '✕' : '☰';
+    });
+    siteNav.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', closeNav);
+    });
+    document.addEventListener('click', function (e) {
+      if (siteNav.classList.contains('open') && !siteNav.contains(e.target) && !menuBtn.contains(e.target)) {
+        closeNav();
+      }
+    });
+
+    // ── Year ──
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // ── Scroll reveal ──
+    var revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.01 });
+      revealEls.forEach(function (el) { observer.observe(el); });
+    } else {
+      revealEls.forEach(function (el) { el.classList.add('visible'); });
+    }
+    setTimeout(function () { revealEls.forEach(function (el) { el.classList.add('visible'); }); }, 2000);
+
+    // ── Scroll-to-top circular progress button (passive for smooth mobile scroll) ──
+    var scrollBtn = document.getElementById('scroll-top');
+    var scrollRing = document.getElementById('scroll-ring');
+    var circumference = 2 * Math.PI * 20;
+    scrollRing.style.strokeDasharray = circumference;
+    scrollRing.style.strokeDashoffset = circumference;
+
+    window.addEventListener('scroll', function () {
+      var scrolled = window.scrollY;
+      var maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      var pct = Math.min(1, Math.max(0, scrolled / maxScroll));
+      scrollRing.style.strokeDashoffset = circumference * (1 - pct);
+      if (scrolled > 320) scrollBtn.classList.add('show');
+      else scrollBtn.classList.remove('show');
+    }, { passive: true });
+    scrollBtn.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // ── Lightweight stat count-up (runs once) ──
+    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduced) {
+      document.querySelectorAll('[data-count-target]').forEach(function (el) {
+        var target = parseInt(el.getAttribute('data-count-target'), 10);
+        var suffix = el.getAttribute('data-count-suffix') || '';
+        var start = performance.now();
+        var duration = 900;
+        function tick(now) {
+          var t = Math.min(1, (now - start) / duration);
+          var eased = 1 - Math.pow(1 - t, 3);
+          el.innerHTML = Math.round(eased * target) + '<span>' + suffix + '</span>';
+          if (t < 1) requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+      });
+    }
+  </script>
+
+</body>
+</html>
